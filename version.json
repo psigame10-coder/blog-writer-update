@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1124",
- "notes": "지도 줌을 약 3.5배 당김",
+ "version": "2026.12.21.1125",
+ "notes": "지도에서 V-WORLD 글자 빼기",
  "file": "update.zip",
- "sha256": "11d4bff5a8e9280ddf8ca2a082fc84bd01bb033899683b792fd900564c069b0b",
- "date": "2026-12-21 11:24"
+ "sha256": "d31b56a2b8924f1c9aab3acdc77d318f75aa53a93501cf5744549d007d22d12d",
+ "date": "2026-12-21 11:25"
 }
