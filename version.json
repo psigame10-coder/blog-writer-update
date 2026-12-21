@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1128",
- "notes": "지도 줌 전 단계로 되돌림",
+ "version": "2026.12.21.1129",
+ "notes": "지도를 항공사진(위성)으로",
  "file": "update.zip",
- "sha256": "0d8314e80c1a7f868f9c782edfe81fb362519d5224e9cd12144af7e2fe4ec6fc",
- "date": "2026-12-21 11:28"
+ "sha256": "3ecabcc8fba32023cc376f996ce08e00b3b5f834bfce5014a7db87513bffa21d",
+ "date": "2026-12-21 11:29"
 }
