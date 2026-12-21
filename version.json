@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1127",
- "notes": "지도 줌 한 단계 멀리",
+ "version": "2026.12.21.1128",
+ "notes": "지도 줌 전 단계로 되돌림",
  "file": "update.zip",
- "sha256": "4cfaa5c473b5e97d3b0e35161145eedd1516a60a1a1cfcc8ca23f3c32994538e",
- "date": "2026-12-21 11:27"
+ "sha256": "0d8314e80c1a7f868f9c782edfe81fb362519d5224e9cd12144af7e2fe4ec6fc",
+ "date": "2026-12-21 11:28"
 }
