@@ -1,7 +1,7 @@
 {
- "version": "2026.12.21.1129",
- "notes": "지도를 항공사진(위성)으로",
+ "version": "2026.12.21.1130",
+ "notes": "항공사진 도로 회색 없애기",
  "file": "update.zip",
- "sha256": "3ecabcc8fba32023cc376f996ce08e00b3b5f834bfce5014a7db87513bffa21d",
- "date": "2026-12-21 11:29"
+ "sha256": "2f9398af3f502fb3ca9dc94d3c5a81044fe34a6be524c56667ae9c1b58060ece",
+ "date": "2026-12-21 11:30"
 }
